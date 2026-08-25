@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "question": "Qual é o nome da técnica de elemento raio criada por Kakashi Hatake e ensinada a Sasuke Uchiha?",
+    "options": ["Rasengan", "Chidori (Mil Pássaros)", "Kage Bunshin no Jutsu", "Amaterasu"],
+    "correctAnswer": "Chidori (Mil Pássaros)",
+    "explanation": "O Chidori foi criado por Kakashi Hatake. O som marcante da técnica lembra o gorjear de milhares de pássaros devido à altíssima concentração de chakra do elemento raio."
+  },
+  {
+    "id": 2,
+    "question": "Qual é o nome do demônio de nove caudas (Kyuubi) selado dentro de Naruto Uzumaki?",
+    "options": ["Shukaku", "Matatabi", "Kurama", "Gyuki"],
+    "correctAnswer": "Kurama",
+    "explanation": "Kurama é a Bijuu de Nove Caudas. Apesar de temido no início, tornou-se o grande companheiro e parceiro de batalhas de Naruto."
+  },
+  {
+    "id": 3,
+    "question": "Qual jutsu elemental de fogo é a técnica tradicional de assinatura do Clã Uchiha?",
+    "options": ["Katon: Goukakyuu no Jutsu (Bola de Fogo)", "Suiton: Suiryuudan no Jutsu", "Fuuton: Rasenshuriken", "Doton: Doryuu Jousai"],
+    "correctAnswer": "Katon: Goukakyuu no Jutsu (Bola de Fogo)",
+    "explanation": "O Jutsu Bola de Fogo é a marca registrada do clã Uchiha. Um jovem Uchiha só é reconhecido como um ninja adulto após dominar essa técnica."
+  },
+  {
+    "id": 4,
+    "question": "Qual é o nome do Lendário Doujutsu (olho) característico do Clã Uchiha capaz de copiar técnicas e prever movimentos?",
+    "options": ["Byakugan", "Rinnegan", "Sharingan", "Tenseigan"],
+    "correctAnswer": "Sharingan",
+    "explanation": "O Sharingan concede ao usuário a habilidade de ler movimentos em alta velocidade, copiar ninjutsus e conjurar genjutsus poderosos."
+  },
+  {
+    "id": 5,
+    "question": "Qual técnica criada pelo 4º Hokage consiste numa esfera concentrada de chakra giratório e não requer selos de mão?",
+    "options": ["Chidori", "Rasengan", "Shinra Tensei", "Kirin"],
+    "correctAnswer": "Rasengan",
+    "explanation": "O Rasengan levou 3 anos para ser aperfeiçoado por Minato Namikaze. Não exige selos de mão, concentrando rotação e potência pura de chakra."
+  },
+  {
+    "id": 6,
+    "question": "Qual ninja renegado da Akatsuki usa argila explosiva e afirma que 'A Arte é uma Explosão!'?",
+    "options": ["Sasori", "Deidara", "Itachi Uchiha", "Kakuzu"],
+    "correctAnswer": "Deidara",
+    "explanation": "Deidara molda argila especial infundida com chakra através de bocas nas palmas de suas mãos para criar esculturas detonáveis C1 a C4."
+  },
+  {
+    "id": 7,
+    "question": "Qual é o nome da vila oculta onde Naruto nasceu e que foi fundada por Hashirama Senju e Madara Uchiha?",
+    "options": ["Vila da Névoa", "Vila da Areia", "Vila da Folha (Konohagakure)", "Vila da Chuva"],
+    "correctAnswer": "Vila da Folha (Konohagakure)",
+    "explanation": "Konohagakure é o berço do protagonista e a primeira vila oculta shinobi estabelecida no mundo de Naruto."
+  },
+  {
+    "id": 8,
+    "question": "Qual lendário Espadachim da Névoa empunha a espada Kubikiribouchou (Lâmina Executor)?",
+    "options": ["Zabuza Momochi", "Kisame Hoshigaki", "Chojuro", "Suigetsu Hozuki"],
+    "correctAnswer": "Zabuza Momochi",
+    "explanation": "Zabuza Momochi, o Demônio da Névoa Oculta, foi o primeiro grande adversário ninja enfrentado pelo Time 7 de Kakashi."
+  },
+  {
+    "id": 9,
+    "question": "Qual jutsu supremo de trovão usando relâmpagos naturais foi invocado por Sasuke contra seu irmão Itachi?",
+    "options": ["Chidori Nagashi", "Kirin", "Raikiri", "Gian"],
+    "correctAnswer": "Kirin",
+    "explanation": "O Kirin canaliza o raio vindo diretamente do céu aquecido pelas chamas. Atinge o alvo na velocidade da luz (1/1000 de segundo)."
+  },
+  {
+    "id": 10,
+    "question": "Qual é o nome do Lendário Doujutsu Supremo com círculos concêntricos pertencente a Pain (Nagato)?",
+    "options": ["Byakugan", "Jougan", "Rinnegan", "Tenseigan"],
+    "correctAnswer": "Rinnegan",
+    "explanation": "O Rinnegan permite controlar a gravidade (Shinra Tensei e Banshou Ten'in) e dominar as habilidades dos Seis Caminhos da Dor."
+  },
+  {
+    "id": 11,
+    "question": "Quem foi o líder e mestre do Time 7 (Naruto, Sasuke e Sakura), mundialmente conhecido como o 'Ninja Copiador'?",
+    "options": ["Kakashi Hatake", "Jiraiya", "Iruka Umino", "Asuma Sarutobi"],
+    "correctAnswer": "Kakashi Hatake",
+    "explanation": "Kakashi Hatake copiou mais de mil jutsus usando o Sharingan presenteado por seu amigo Obito Uchiha."
+  },
+  {
+    "id": 12,
+    "question": "Qual dos Lendários Sannin é o mestre de Naruto que lhe ensinou o Rasengan e o Modo Sábio?",
+    "options": ["Orochimaru", "Jiraiya (Gama Sennin)", "Tsunade Senju", "Danzo Shimura"],
+    "correctAnswer": "Jiraiya (Gama Sennin)",
+    "explanation": "Jiraiya foi um dos shinobi mais amados e respeitados, responsável por treinar Minato Namikaze, Nagato e Naruto Uzumaki."
+  },
+  {
+    "id": 13,
+    "question": "Qual técnica proibida criada por Tobirama Senju permite ressuscitar mortos utilizando um receptáculo vivo?",
+    "options": ["Edo Tensei (Reencarnação do Mundo Impuro)", "Izanagi", "Kotoamatsukami", "Shiki Fuujin"],
+    "correctAnswer": "Edo Tensei (Reencarnação do Mundo Impuro)",
+    "explanation": "O Edo Tensei vincula a alma de um falecido a um corpo vivo sacrifício, tornando o ressuscitado imortal e com chakra infinito até ser selado."
+  },
+  {
+    "id": 14,
+    "question": "Qual herdeira do Clã Hyuuga possui o Byakugan e sempre admirou a determinação de Naruto?",
+    "options": ["Sakura Haruno", "Ino Yamanaka", "Tenten", "Hinata Hyuuga"],
+    "correctAnswer": "Hinata Hyuuga",
+    "explanation": "Hinata sempre viu o esforço e a força de vontade de Naruto como inspiração, tornando-se sua esposa e mãe de Boruto e Himawari."
+  },
+  {
+    "id": 15,
+    "question": "Qual é a técnica suprema executada por Might Guy ao abrir o Oitavo Portão Interno contra Madara Uchiha?",
+    "options": ["Asakura (Tigre do Anoitecer)", "Gai Noturno (Yagai)", "Hirudora (Tigre do Meio-Dia)", "Omote Renge"],
+    "correctAnswer": "Gai Noturno (Yagai)",
+    "explanation": "O Gai Noturno manifesta uma aura vermelha em forma de dragão tão veloz que distorce o próprio espaço-tempo ao redor do alvo."
+  },
+  {
+    "id": 16,
+    "question": "Quem é o irmão mais velho de Sasuke que eliminou o Clã Uchiha sob ordens secretas dos superiores de Konoha?",
+    "options": ["Itachi Uchiha", "Madara Uchiha", "Obito Uchiha", "Shisui Uchiha"],
+    "correctAnswer": "Itachi Uchiha",
+    "explanation": "Itachi sacrificou sua própria reputação e vida como ninja renegado para proteger a Vila da Folha e manter seu irmão caçula a salvo."
+  },
+  {
+    "id": 17,
+    "question": "Qual membro imortal da Akatsuki possui 5 corações roubados e domina todas as transformações da natureza?",
+    "options": ["Hidan", "Kakuzu", "Sasori", "Kisame Hoshigaki"],
+    "correctAnswer": "Kakuzu",
+    "explanation": "Kakuzu estendia sua longevidade arrancando corações de shinobis inimigos através de seus fios pretos (Jinguokuyo)."
+  },
+  {
+    "id": 18,
+    "question": "Qual é a Bijuu de Uma Cauda (Ichibi) feita de areia que esteve selada em Gaara da Vila da Areia?",
+    "options": ["Shukaku", "Isobu", "Son Goku", "Kokuou"],
+    "correctAnswer": "Shukaku",
+    "explanation": "Shukaku é a Besta de Uma Cauda. Concedia a Gaara o controle da areia e a defesa absoluta enquanto ele dormia ou lutava."
+  },
+  {
+    "id": 19,
+    "question": "Como é chamada a arte que permite aos ninjas canalizarem e utilizarem a Energia da Natureza (Senjutsu)?",
+    "options": ["Modo Sábio (Sennin Mode)", "Modo Kyuubi", "Marca da Maldição", "Goudama"],
+    "correctAnswer": "Modo Sábio (Sennin Mode)",
+    "explanation": "O Modo Sábio combina o chakra físico e espiritual do usuário com a Energia Natural, aumentando drasticamente força, velocidade e sensibilidade."
+  },
+  {
+    "id": 20,
+    "question": "Qual marionetista da Akatsuki substituiu a maior parte do próprio corpo por partes mecânicas de boneco?",
+    "options": ["Kankuro", "Sasori", "Chiyo", "Deidara"],
+    "correctAnswer": "Sasori",
+    "explanation": "Sasori da Areia Vermelha transformou seu próprio corpo em marionete, mantendo apenas o seu 'coração' (núcleo de carne) vivo."
+  }
+]

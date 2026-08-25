@@ -1,50 +1,113 @@
-# Welcome to your Expo app 👋
+# 🥷 Quiz App - Universo Naruto
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+> **Status do Projeto**: Concluído ✔️  
+> **Curso**: Desenvolvimento Mobile com React Native - SENAI 2025 (4º Semestre)  
+> **Professor Orientador**: Prof. Rafael Ribas
 
-## Get started
+---
 
-1. Install dependencies
+### 📋 Tabela de Conteúdos
+- [Descrição do Projeto](#-descrição-do-projeto)
+- [Funcionalidades](#-funcionalidades)
+- [Funcionalidades Adicionais (Desafios)](#-funcionalidades-adicionais-desafios)
+- [Tecnologias Utilizadas](#️-tecnologias-utilizadas)
+- [Como Rodar o Projeto Localmente](#️-como-rodar-o-projeto-localmente)
+- [Estrutura de Arquivos](#-estrutura-de-arquivos)
+- [Autor](#-autor)
 
-   ```bash
-   npm install
-   ```
+---
 
-2. Start the app
+### 📖 Descrição do Projeto
+<p align="center">
+  O <b>Quiz App Ninja</b> é uma aplicação mobile moderna e interativa desenvolvida em <b>React Native</b> com <b>Expo</b> e <b>TypeScript</b>. O jogo desafia os conhecimentos do usuário sobre o universo de Naruto com 20 perguntas dinâmicas, contagem regressiva por questão, sistema de vidas, animações nativas fluidas, efeitos sonoros originais de jutsus e vibração tátil!
+</p>
 
-   ```bash
-   npx expo start
-   ```
+---
 
-In the output, you'll find options to open the app in a
+### 🚀 Funcionalidades
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- **🔀 Quiz 100% Dinâmico & Aleatório**: A cada nova partida, tanto a ordem das perguntas quanto as posições das alternativas (A, B, C, D) são embaralhadas aleatoriamente.
+- **⏱️ Cronômetro Regressivo**: 15 segundos por pergunta com indicador visual de progresso e sinal de alerta nos últimos 5 segundos.
+- **❤️ Sistema de 3 Vidas**: O jogador inicia com 3 vidas. Caso erre a pergunta ou o tempo esgote, 1 vida é perdida. O jogo entra em **Game Over** se as 3 vidas acabarem.
+- **🎭 Animações Nativas (`Animated` API)**:
+  - Transições suaves de transparência e deslize vertical (Fade-in + Slide-up) ao carregar novas perguntas.
+  - Efeito de tremor (Shake) no card quando o jogador toma dano/erra uma questão.
+  - Pulso em escala no relógio durante a contagem crítica.
+- **🔊 Sons Originais & Vibração (Haptics)**:
+  - Efeitos sonoros de ataques icônicos de Naruto (Chidori, Rasengan, Katon, Kirin, etc.).
+  - Vibração tátil diferenciada para acertos e erros.
+- **🏆 Patente Ninja & Pontuação**: Classificação final variando entre **Hokage Lendário**, **Jounin de Elite**, **Chunin Promissor** e **Estudante da Academia**.
+- **💡 Sabedoria Ninja**: Exibição de explicações didáticas sobre a resposta correta após cada escolha.
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+---
 
-## Get a fresh project
+### ✨ Funcionalidades Adicionais (Desafios)
 
-When you're ready, run:
+#### 1. Cronômetro por Pergunta
+* **Como funciona**: Implementado através do hook `useEffect` e `setInterval`. Quando o tempo chega a zero, a questão é marcada como estourada, trava as opções e desconta 1 vida do jogador.
+
+#### 2. Embaralhamento com Algoritmo Fisher-Yates
+* **Como funciona**: Criada a função `shuffleArray` em `utils/shuffle.ts` para garantir que o quiz nunca se repita, mantendo a resposta correta sincronizada por comparação de strings.
+
+#### 3. Sistema de Vidas com Game Over
+* **Como funciona**: Controle de estado `lives` (iniciando em 3). Se zerar, o fluxo navega diretamente para a tela final de resultados com tema de Game Over (`💔`).
+
+#### 4. Animações Nativas sem Bibliotecas Externas
+* **Como funciona**: Utilização direta do `Animated.parallel` e `Animated.sequence` com `useNativeDriver: true` para obter performance nativa de 60 FPS nos dispositivos.
+
+---
+
+### 🛠️ Tecnologias Utilizadas
+
+- **[React Native](https://reactnative.dev/)** `v0.81.5`
+- **[Expo Framework](https://expo.dev/)** `v54.0.35`
+- **[TypeScript](https://www.typescriptlang.org/)** `v5.9.2`
+- **[Expo AV](https://docs.expo.dev/versions/latest/sdk/av/)** (Efeitos Sonoros)
+- **[Expo Haptics](https://docs.expo.dev/versions/latest/sdk/haptics/)** (Feedback Tátil/Vibração)
+
+---
+
+### ⚙️ Como Rodar o Projeto Localmente
 
 ```bash
-npm run reset-project
+# 1. Clone o repositório ou navegue até a pasta do projeto
+$ cd quiz_app
+
+# 2. Instale as dependências
+$ npm install
+
+# 3. Inicie o servidor de desenvolvimento Expo
+$ npx expo start
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+> **Dica**: No terminal do Expo, pressione `w` para abrir no navegador web, ou leia o QR Code usando o aplicativo **Expo Go** no seu smartphone Android/iOS.
 
-## Learn more
+---
 
-To learn more about developing your project with Expo, look at the following resources:
+### 📂 Estrutura de Arquivos
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```text
+quiz_app/
+├── assets/
+│   └── sounds/        # Arquivos WAV dos efeitos sonoros de ataques
+├── components/
+│   ├── StartScreen.tsx # Tela inicial com regras do jogo
+│   ├── QuizScreen.tsx  # Tela principal do quiz (Cronômetro, Vidas e Animações)
+│   └── ScoreScreen.tsx # Tela final com pontuação, patente e Game Over
+├── utils/
+│   ├── shuffle.ts      # Algoritmo de embaralhamento Fisher-Yates
+│   └── audioHelper.ts  # Gerenciador de efeitos sonoros com Expo AV
+├── questions.json      # Banco de dados com 20 perguntas e explicações
+├── app/
+│   └── index.tsx       # Ponto de entrada do Expo Router
+└── README.md           # Documentação completa do projeto
+```
 
-## Join the community
+---
 
-Join our community of developers creating universal apps.
+### 👨‍💻 Autor
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Desenvolvido com dedicação para o curso de **React Native / Desenvolvimento Mobile**.
+
+**Orientador**: Prof. Rafael Ribas  
+**Instituição**: SENAI 2025  
