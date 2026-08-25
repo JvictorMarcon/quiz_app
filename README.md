@@ -1,6 +1,8 @@
-# 🥷 Quiz App - Universo Naruto
+# 🥷 Quiz App - João Victor Marcondes
 
 > **Status do Projeto**: Concluído ✔️  
+> **Desenvolvedor**: João Victor Marcondes  
+> **Repositório**: [github.com/JvictorMarcon/quiz_app](https://github.com/JvictorMarcon/quiz_app.git)  
 > **Curso**: Desenvolvimento Mobile com React Native - SENAI 2025 (4º Semestre)  
 > **Professor Orientador**: Prof. Rafael Ribas
 
@@ -19,7 +21,7 @@
 
 ### 📖 Descrição do Projeto
 <p align="center">
-  O <b>Quiz App Ninja</b> é uma aplicação mobile moderna e interativa desenvolvida em <b>React Native</b> com <b>Expo</b> e <b>TypeScript</b>. O jogo desafia os conhecimentos do usuário sobre o universo de Naruto com 20 perguntas dinâmicas, contagem regressiva por questão, sistema de vidas, animações nativas fluidas, efeitos sonoros originais de jutsus e vibração tátil!
+  O <b>Quiz App Ninja</b> é uma aplicação mobile moderna e interativa desenvolvida em <b>React Native</b> com <b>Expo</b> e <b>TypeScript</b> por João Victor Marcondes. O jogo desafia os conhecimentos do usuário sobre o universo de Naruto com 20 perguntas dinâmicas, contagem regressiva por questão, sistema de vidas, animações nativas fluidas, efeitos sonoros originais de jutsus e vibração tátil!
 </p>
 
 ---
@@ -70,13 +72,16 @@
 ### ⚙️ Como Rodar o Projeto Localmente
 
 ```bash
-# 1. Clone o repositório ou navegue até a pasta do projeto
+# 1. Clone o repositório
+$ git clone https://github.com/JvictorMarcon/quiz_app.git
+
+# 2. Navegue até o diretório do projeto
 $ cd quiz_app
 
-# 2. Instale as dependências
+# 3. Instale as dependências
 $ npm install
 
-# 3. Inicie o servidor de desenvolvimento Expo
+# 4. Inicie o servidor de desenvolvimento Expo
 $ npx expo start
 ```
 
@@ -107,7 +112,8 @@ quiz_app/
 
 ### 👨‍💻 Autor
 
-Desenvolvido com dedicação para o curso de **React Native / Desenvolvimento Mobile**.
+Desenvolvido por **João Victor Marcondes**.
 
-**Orientador**: Prof. Rafael Ribas  
-**Instituição**: SENAI 2025  
+- **Repositório GitHub**: [https://github.com/JvictorMarcon/quiz_app.git](https://github.com/JvictorMarcon/quiz_app.git)
+- **Orientador**: Prof. Rafael Ribas  
+- **Instituição**: SENAI DS 2025 (4º Semestre)  
